@@ -1,0 +1,5 @@
+issue_type,date,branch,sku,item_id,raw_value,cleaned_value,resolution
+negative_operational_record,2023-07-26,PL-South,SN-028,ITEM-SN-010,"units=-3, deliv=-3, stock=-2",Excluded,Excluded corrupted record with negative sales/delivery/stock quantities
+negative_operational_record,2023-09-21,PL-Central,SN-010,ITEM-SN-010,"units=-25, deliv=-11, stock=-12",Excluded,Excluded corrupted record with negative sales/delivery/stock quantities
+negative_operational_record,2024-03-14,PL-Central,RE-007,ITEM-RE-007,"units=-8, deliv=-7, stock=-6",Excluded,Excluded corrupted record with negative sales/delivery/stock quantities
+partial_boundary_month,2022-01,ALL,ALL,ALL,11,0,Excluded partial month (11 observed days < 20)

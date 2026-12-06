@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  fastapi:
+    build: .
+    container_name: fmcg_forecast_api
+    ports:
+      - "8000:8000"
+    environment:
+      - API_USERNAME=admin
+      - API_PASSWORD=admin
+      - PYTHONPATH=/app
+    restart: unless-stopped
+
+  dashboard:
+    build: .
+    container_name: fmcg_forecast_dashboard
+    command: streamlit run src/dashboard.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    environment:
+      - API_USERNAME=admin
+      - API_PASSWORD=admin
+      - PYTHONPATH=/app
+    depends_on:
+      - fastapi
+    restart: unless-stopped

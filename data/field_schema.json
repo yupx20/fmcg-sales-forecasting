@@ -1,0 +1,170 @@
+[
+  {
+    "name": "date",
+    "dtype": "str",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 1076,
+    "sample_values": [
+      "2022-01-21",
+      "2022-01-21",
+      "2022-01-21"
+    ]
+  },
+  {
+    "name": "sku",
+    "dtype": "str",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 30,
+    "sample_values": [
+      "MI-006",
+      "MI-006",
+      "MI-006"
+    ]
+  },
+  {
+    "name": "brand",
+    "dtype": "str",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 14,
+    "sample_values": [
+      "MiBrand1",
+      "MiBrand1",
+      "MiBrand1"
+    ]
+  },
+  {
+    "name": "segment",
+    "dtype": "str",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 13,
+    "sample_values": [
+      "Milk-Seg3",
+      "Milk-Seg3",
+      "Milk-Seg3"
+    ]
+  },
+  {
+    "name": "category",
+    "dtype": "str",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 5,
+    "sample_values": [
+      "Milk",
+      "Milk",
+      "Milk"
+    ]
+  },
+  {
+    "name": "channel",
+    "dtype": "str",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 3,
+    "sample_values": [
+      "Retail",
+      "Retail",
+      "Retail"
+    ]
+  },
+  {
+    "name": "region",
+    "dtype": "str",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 3,
+    "sample_values": [
+      "PL-Central",
+      "PL-North",
+      "PL-South"
+    ]
+  },
+  {
+    "name": "pack_type",
+    "dtype": "str",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 3,
+    "sample_values": [
+      "Multipack",
+      "Single",
+      "Carton"
+    ]
+  },
+  {
+    "name": "price_unit",
+    "dtype": "float64",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 751,
+    "sample_values": [
+      "2.38",
+      "1.55",
+      "4.0"
+    ]
+  },
+  {
+    "name": "promotion_flag",
+    "dtype": "int64",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 2,
+    "sample_values": [
+      "0",
+      "1",
+      "0"
+    ]
+  },
+  {
+    "name": "delivery_days",
+    "dtype": "int64",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 5,
+    "sample_values": [
+      "1",
+      "3",
+      "5"
+    ]
+  },
+  {
+    "name": "stock_available",
+    "dtype": "int64",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 355,
+    "sample_values": [
+      "141",
+      "0",
+      "118"
+    ]
+  },
+  {
+    "name": "delivered_qty",
+    "dtype": "int64",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 321,
+    "sample_values": [
+      "128",
+      "129",
+      "161"
+    ]
+  },
+  {
+    "name": "units_sold",
+    "dtype": "int64",
+    "non_null_count": 190757,
+    "null_count": 0,
+    "unique_count": 135,
+    "sample_values": [
+      "9",
+      "0",
+      "8"
+    ]
+  }
+]

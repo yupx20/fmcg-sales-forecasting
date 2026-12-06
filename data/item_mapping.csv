@@ -1,0 +1,8 @@
+item_id,category,skus,brands,segments,record_count
+ITEM-JU-021,Juice,JU-021,JuBrand3,Juice-Seg3,6943
+ITEM-MI-002,Milk,MI-002,MiBrand2,Milk-Seg1,5067
+ITEM-MI-006,Milk,MI-006|MI-008|MI-011|MI-022|MI-023|MI-026,MiBrand1|MiBrand3|MiBrand4,Milk-Seg2|Milk-Seg3,39528
+ITEM-RE-004,ReadyMeal,RE-004|RE-017|RE-025,ReBrand1|ReBrand2,ReadyMeal-Seg2|ReadyMeal-Seg3,19381
+ITEM-RE-007,ReadyMeal,RE-007|RE-015,ReBrand4,ReadyMeal-Seg1,14855
+ITEM-SN-010,SnackBar,SN-010|SN-013|SN-019|SN-027|SN-028|SN-030,SnBrand2|SnBrand3,SnackBar-Seg1|SnackBar-Seg2|SnackBar-Seg3,32276
+ITEM-YO-001,Yogurt,YO-001|YO-003|YO-005|YO-009|YO-012|YO-014|YO-016|YO-018|YO-020|YO-024|YO-029,YoBrand1|YoBrand2|YoBrand3|YoBrand4,Yogurt-Seg1|Yogurt-Seg2|Yogurt-Seg3,72707

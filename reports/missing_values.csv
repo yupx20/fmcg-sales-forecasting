@@ -1,0 +1,15 @@
+column,missing_count,missing_percentage
+date,0,0.0
+sku,0,0.0
+brand,0,0.0
+segment,0,0.0
+category,0,0.0
+channel,0,0.0
+region,0,0.0
+pack_type,0,0.0
+price_unit,0,0.0
+promotion_flag,0,0.0
+delivery_days,0,0.0
+stock_available,0,0.0
+delivered_qty,0,0.0
+units_sold,0,0.0

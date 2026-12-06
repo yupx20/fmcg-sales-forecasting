@@ -1,0 +1,23 @@
+{"timestamp": "2026-12-05T08:07:54.333262+00:00", "actor": "admin", "tool": "list_branches", "parameters": {}, "status": "SUCCESS", "latency_ms": 0.0, "error": null}
+{"timestamp": "2026-12-05T08:07:54.344541+00:00", "actor": "admin", "tool": "search_items", "parameters": {"query": "MI-026"}, "status": "SUCCESS", "latency_ms": 0.01, "error": null}
+{"timestamp": "2026-12-05T08:07:54.355126+00:00", "actor": "admin", "tool": "get_item_mapping", "parameters": {"item_id": "ITEM-MI-006"}, "status": "SUCCESS", "latency_ms": 0.0, "error": null}
+{"timestamp": "2026-12-05T08:07:54.365775+00:00", "actor": "admin", "tool": "get_forecast", "parameters": {"branch": "PL-Central", "item_id": "MI-026", "metric": "revenue", "months": 3}, "status": "SUCCESS", "latency_ms": 0.01, "error": null}
+{"timestamp": "2026-12-05T08:07:54.379115+00:00", "actor": "admin", "tool": "get_forecast", "parameters": {"branch": "PL-North", "item_id": "MI-026", "metric": "quantity", "months": 3}, "status": "SUCCESS", "latency_ms": 0.01, "error": null}
+{"timestamp": "2026-12-05T08:07:54.526368+00:00", "actor": "admin", "tool": "get_sales_data", "parameters": {"branch": "PL-Central", "item_id": "MI-026", "limit": 5}, "status": "SUCCESS", "latency_ms": 137.4, "error": null}
+{"timestamp": "2026-12-05T08:07:54.540091+00:00", "actor": "admin", "tool": "list_branches", "parameters": {}, "status": "SUCCESS", "latency_ms": 0.0, "error": null}
+{"timestamp": "2026-12-05T08:11:19.504080+00:00", "actor": "admin", "tool": "list_branches", "parameters": {}, "status": "SUCCESS", "latency_ms": 0.0, "error": null}
+{"timestamp": "2026-12-05T08:11:19.514875+00:00", "actor": "admin", "tool": "search_items", "parameters": {"query": "MI-026"}, "status": "SUCCESS", "latency_ms": 0.01, "error": null}
+{"timestamp": "2026-12-05T08:11:19.525440+00:00", "actor": "admin", "tool": "get_item_mapping", "parameters": {"item_id": "ITEM-MI-006"}, "status": "SUCCESS", "latency_ms": 0.0, "error": null}
+{"timestamp": "2026-12-05T08:11:19.533975+00:00", "actor": "admin", "tool": "get_forecast", "parameters": {"branch": "PL-Central", "item_id": "MI-026", "metric": "revenue", "months": 3}, "status": "SUCCESS", "latency_ms": 0.01, "error": null}
+{"timestamp": "2026-12-05T08:11:19.543493+00:00", "actor": "admin", "tool": "get_forecast", "parameters": {"branch": "PL-North", "item_id": "MI-026", "metric": "quantity", "months": 3}, "status": "SUCCESS", "latency_ms": 0.01, "error": null}
+{"timestamp": "2026-12-05T08:11:19.676357+00:00", "actor": "admin", "tool": "get_sales_data", "parameters": {"branch": "PL-Central", "item_id": "MI-026", "limit": 5}, "status": "SUCCESS", "latency_ms": 122.92, "error": null}
+{"timestamp": "2026-12-05T08:11:19.687496+00:00", "actor": "admin", "tool": "list_branches", "parameters": {}, "status": "SUCCESS", "latency_ms": 0.0, "error": null}
+{"timestamp": "2026-12-05T12:35:33.818111+00:00", "actor": "admin", "tool": "get_forecast", "parameters": {"branch": "PL-North", "item_id": "ITEM-JU-021", "metric": "quantity", "months": 3}, "status": "SUCCESS", "latency_ms": 0.01, "error": null}
+{"timestamp": "2026-12-05T12:35:53.147060+00:00", "actor": "admin", "tool": "get_forecast", "parameters": {"branch": "PL-Central", "item_id": "ITEM-MI-006", "metric": "revenue", "months": 3}, "status": "SUCCESS", "latency_ms": 0.01, "error": null}
+{"timestamp": "2026-12-05T12:55:43.389248+00:00", "actor": "admin", "tool": "list_branches", "parameters": {}, "status": "SUCCESS", "latency_ms": 0.0, "error": null}
+{"timestamp": "2026-12-05T12:55:43.407353+00:00", "actor": "admin", "tool": "search_items", "parameters": {"query": "MI-026"}, "status": "SUCCESS", "latency_ms": 0.01, "error": null}
+{"timestamp": "2026-12-05T12:55:43.424253+00:00", "actor": "admin", "tool": "get_item_mapping", "parameters": {"item_id": "ITEM-MI-006"}, "status": "SUCCESS", "latency_ms": 0.0, "error": null}
+{"timestamp": "2026-12-05T12:55:43.439976+00:00", "actor": "admin", "tool": "get_forecast", "parameters": {"branch": "PL-Central", "item_id": "MI-026", "metric": "revenue", "months": 3}, "status": "SUCCESS", "latency_ms": 0.01, "error": null}
+{"timestamp": "2026-12-05T12:55:43.452976+00:00", "actor": "admin", "tool": "get_forecast", "parameters": {"branch": "PL-North", "item_id": "MI-026", "metric": "quantity", "months": 3}, "status": "SUCCESS", "latency_ms": 0.01, "error": null}
+{"timestamp": "2026-12-05T12:55:43.929635+00:00", "actor": "admin", "tool": "get_sales_data", "parameters": {"branch": "PL-Central", "item_id": "MI-026", "limit": 5}, "status": "SUCCESS", "latency_ms": 465.28, "error": null}
+{"timestamp": "2026-12-05T12:55:43.940676+00:00", "actor": "admin", "tool": "list_branches", "parameters": {}, "status": "SUCCESS", "latency_ms": 0.0, "error": null}

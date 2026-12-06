@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pyc
+*.pdf
+.pytest_cache/
+.data/audit_log.jsonl
+reports/figures/

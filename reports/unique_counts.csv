@@ -1,0 +1,15 @@
+column,unique_count
+date,1076
+sku,30
+brand,14
+segment,13
+category,5
+channel,3
+region,3
+pack_type,3
+price_unit,751
+promotion_flag,2
+delivery_days,5
+stock_available,355
+delivered_qty,321
+units_sold,135
