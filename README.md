@@ -190,17 +190,3 @@ Exposes 5 strictly typed, read-only tools in `src/protocol.py`:
 Every response returns a standard governance envelope (`source`, `tool`, `generated_at`, `data_as_of`, `model`, `is_stale`, `stale_warning`, `data`) and logs calls to `data/audit_log.jsonl`.
 
 ---
-
-## Deployment
-
-### Streamlit Community Cloud
-1. Push this repository to GitHub.
-2. Open [share.streamlit.io](https://share.streamlit.io), select your repository and branch, and set **Main file path** to `src/dashboard.py`.
-3. `requirements.txt` contains lightweight runtime packages only (no heavy Stan compiler), ensuring fast deployment.
-
-### Docker Compose (FastAPI + Streamlit)
-```bash
-docker-compose up --build -d
-```
-- REST API: `http://localhost:8000`
-- Streamlit Dashboard: `http://localhost:8501`
